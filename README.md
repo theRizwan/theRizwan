@@ -115,8 +115,7 @@ downloads/month)
 - [flash-list#2444](https://github.com/Shopify/flash-list/pull/2444): fix and deterministic test for a P1
   diagnosed by the reporter. [shadcn/ui#11463](https://github.com/shadcn-ui/ui/pull/11463): the prefix
   transform stripped quotes inside class values; 1,435 registry components checked, 0 regressions.
-  [expo#48960](https://github.com/expo/expo/pull/48960): a lint rule for secrets in `EXPO_PUBLIC_`
-  variables. Also [xml-js#224](https://github.com/nashwaan/xml-js/pull/224) and
+  Also [xml-js#224](https://github.com/nashwaan/xml-js/pull/224) and
   [eslint-plugin-react-native#342](https://github.com/Intellicode/eslint-plugin-react-native/pull/342).
 
 ## Reviewing
