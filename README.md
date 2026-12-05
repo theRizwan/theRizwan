@@ -123,7 +123,9 @@ downloads/month)
 - [ReScience C, submission #113](https://github.com/ReScience/submissions/issues/113#issuecomment-5559647550):
   reviewed a C++ replication of a sedimentation-driven suspension flow model for reproducibility and code
   clarity. Builds were warning-free and output byte-identical; the calibration recovered the article's six
-  fitted values. Thirteen comments on packaging, since addressed by the author.
+  fitted values. Thirteen comments on packaging, since addressed by the author. Accepted and published on 3 Dec
+  2026 as ReScience C 11(1) #4, [doi:10.5281/zenodo.24791313](https://doi.org/10.5281/zenodo.24791313), which
+  names me as reviewer.
 
 ## Packages
 
