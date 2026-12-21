@@ -38,6 +38,12 @@ source-editing layer inside Vite and Rollup)
   [#367](https://github.com/Rich-Harris/magic-string/pull/367): `replace` matched inside removed and
   overwritten text at chunk boundaries. 17,070 of 19,761 exhaustive cases wrong before, 0 after.
   Shipped in `1.4.4`.
+- [#384](https://github.com/made-in-common/magic-string/pull/384): an empty match in an empty string
+  was dropped, a regression from my own #366 that my differential tester
+  [twincheck](https://github.com/theRizwan/twincheck) found.
+  [#385](https://github.com/made-in-common/magic-string/pull/385): `update()` after `move()` deleted
+  text, a `1.4.5` regression. [#386](https://github.com/made-in-common/magic-string/pull/386):
+  `Bundle#indent` skipped the source after an empty one. All three shipped in `1.5.0`.
 
 **[postcss-selector-parser](https://www.npmjs.com/package/postcss-selector-parser)** (~518M
 downloads/month)
@@ -89,21 +95,16 @@ downloads/month)
 - [eslint-plugin-import@7828a5f](https://github.com/import-js/eslint-plugin-import/commit/7828a5f7d98f4d49e39bd6b8028f98fd0d562b48)
   (~215M/month): `no-cycle` crashed the whole lint run on a file path that does not resolve, such as an
   unsaved buffer. Landed as a direct commit, after `2.32.0`.
+- postcss-selector-parser (~518M/month): [#363](https://github.com/postcss/postcss-selector-parser/pull/363)
+  property tests the maintainer asked for, checking generated selectors against round-trip, `sourceIndex`
+  and API invariants with a list of known failures. It found three new bugs, one of them lossy output
+  turning `a |b` into `a|b`. [#358](https://github.com/postcss/postcss-selector-parser/pull/358) a pseudo's
+  name printed twice before a `|`, [#359](https://github.com/postcss/postcss-selector-parser/pull/359)
+  namespaced nodes starting after their namespace (1,062 harness failures before, 0 after). npm latest is
+  still `7.2.1`. Two constructor fixes, #360 and #361, are parked by the maintainer for the next major.
 
 ### In review
 
-- magic-string [#384](https://github.com/Rich-Harris/magic-string/pull/384),
-  [#385](https://github.com/Rich-Harris/magic-string/pull/385),
-  [#386](https://github.com/Rich-Harris/magic-string/pull/386): an empty-string replace, `update()` after
-  `move()` deleting text, and `Bundle#indent` after an empty source. #384 fixes a regression from my own
-  #366, found by my differential tester [twincheck](https://github.com/theRizwan/twincheck).
-- postcss-selector-parser: [#363](https://github.com/postcss/postcss-selector-parser/pull/363) property
-  tests the maintainer asked for, checking generated selectors against round-trip, `sourceIndex` and API
-  invariants with a list of known failures. It found three new bugs, one of them lossy output turning
-  `a |b` into `a|b`. [#358](https://github.com/postcss/postcss-selector-parser/pull/358) a pseudo's name
-  printed twice before a `|`, [#359](https://github.com/postcss/postcss-selector-parser/pull/359)
-  namespaced nodes starting after their namespace (1,062 harness failures before, 0 after). Two
-  constructor fixes, #360 and #361, are parked by the maintainer for the next major.
 - TanStack Router (~82M/month): [#8218](https://github.com/TanStack/router/pull/8218) hydration mismatch in
   `useCanGoBack`, [#8220](https://github.com/TanStack/router/pull/8220) server-function form posts
   returning a 500, bisected to #5517, [#8221](https://github.com/TanStack/router/pull/8221) a static cache
