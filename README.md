@@ -110,6 +110,13 @@ downloads/month)
   returning a 500, bisected to #5517, [#8221](https://github.com/TanStack/router/pull/8221) a static cache
   miss parsing the HTML shell as JSON, [#8830](https://github.com/TanStack/router/pull/8830) a reload that
   overrode navigation when the browser cancelled a lazy chunk during unload.
+- magic-string: [#417](https://github.com/made-in-common/magic-string/pull/417) a negative index below
+  `-length` edited the start of the string where the README says it throws.
+  postcss-selector-parser: [#386](https://github.com/postcss/postcss-selector-parser/pull/386) parsed
+  namespaces lost their source spelling (`é|a` printed as `\E9|a`),
+  [#387](https://github.com/postcss/postcss-selector-parser/pull/387) an attribute namespace of `&` printed
+  a selector that does not parse, [#388](https://github.com/postcss/postcss-selector-parser/pull/388) a class
+  or id before `|` was read as a namespace.
 - Storybook (~83M/month): [#36146](https://github.com/storybookjs/storybook/pull/36146) sidebar ids for
   punctuation-only folder names, fuzzed over 16,656 pairs to show no existing URL changes,
   [#36145](https://github.com/storybookjs/storybook/pull/36145) the `refs` type missing `sourceUrl`.
