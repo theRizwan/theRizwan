@@ -44,6 +44,9 @@ source-editing layer inside Vite and Rollup)
   [#385](https://github.com/made-in-common/magic-string/pull/385): `update()` after `move()` deleted
   text, a `1.4.5` regression. [#386](https://github.com/made-in-common/magic-string/pull/386):
   `Bundle#indent` skipped the source after an empty one. All three shipped in `1.5.0`.
+- [#417](https://github.com/made-in-common/magic-string/pull/417): the README said an index below
+  `-length` throws, but every method clamped it to `0`. The maintainer kept the clamp, so the PR became
+  the documentation and tests for it. Shipped in `1.5.3`.
 
 **[postcss-selector-parser](https://www.npmjs.com/package/postcss-selector-parser)** (~518M
 downloads/month)
@@ -110,9 +113,7 @@ downloads/month)
   returning a 500, bisected to #5517, [#8221](https://github.com/TanStack/router/pull/8221) a static cache
   miss parsing the HTML shell as JSON, [#8830](https://github.com/TanStack/router/pull/8830) a reload that
   overrode navigation when the browser cancelled a lazy chunk during unload.
-- magic-string: [#417](https://github.com/made-in-common/magic-string/pull/417) a negative index below
-  `-length` edited the start of the string where the README says it throws.
-  postcss-selector-parser: [#386](https://github.com/postcss/postcss-selector-parser/pull/386) parsed
+- postcss-selector-parser: [#386](https://github.com/postcss/postcss-selector-parser/pull/386) parsed
   namespaces lost their source spelling (`é|a` printed as `\E9|a`),
   [#387](https://github.com/postcss/postcss-selector-parser/pull/387) an attribute namespace of `&` printed
   a selector that does not parse, [#388](https://github.com/postcss/postcss-selector-parser/pull/388) a class
