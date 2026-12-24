@@ -113,6 +113,10 @@ downloads/month)
   returning a 500, bisected to #5517, [#8221](https://github.com/TanStack/router/pull/8221) a static cache
   miss parsing the HTML shell as JSON, [#8830](https://github.com/TanStack/router/pull/8830) a reload that
   overrode navigation when the browser cancelled a lazy chunk during unload.
+- magic-string: [#425](https://github.com/made-in-common/magic-string/pull/425) `replace` threw when a
+  replacer returned a number, where `String.prototype.replace` converts it,
+  [#426](https://github.com/made-in-common/magic-string/pull/426) sourcemap paths broke on Windows when drive
+  letters differed in case or the source was on another drive.
 - postcss-selector-parser: [#386](https://github.com/postcss/postcss-selector-parser/pull/386) parsed
   namespaces lost their source spelling (`é|a` printed as `\E9|a`),
   [#387](https://github.com/postcss/postcss-selector-parser/pull/387) an attribute namespace of `&` printed
